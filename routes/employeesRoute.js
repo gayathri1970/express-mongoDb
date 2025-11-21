@@ -1,6 +1,5 @@
 import express from "express";
 import bcrypt from "bcryptjs";
-
 import employees from "../models/employees.js";
 
 const router = express.Router();
